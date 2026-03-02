@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link href="Style.css" rel="stylesheet" />
+</head>
+<body id="donation-bg">
+    <header class="header">
+        <!--header use to design header of website like logo and navbar-->
+        <!--logo section-->
+        <div class="logo">
+            <a href="index.html" class="logo">
+                <img src="pic/HeartWe__4_-removebg-preview.png" alt="hearwe logo" />
+            </a>
+        </div>
+        <!--this is nav bar-->
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="hall.html">Halls</a></li>
+                <li><a href="Campaign.html">Campaign</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="donation.html">Donation</a></li>
+                <li><a href="Login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="form-wrapper">
+        <form>
+            <!--form help to collect data for the server after submissin your place holder get blank-->
+            <div class="don-container">
+                <div>
+                    <h3> Payment Method</h3>
+
+                    <img src="hall image/imgcards.png" />
+                </div>
+                <div class="don-form">
+                    <label>Campaign</label>
+                    <select name="select" id="#">
+                        <option value="1">Breast Cancer Awareness</option>
+                        <option value="2">My Marathon</option>
+                        <option value="3">Cake for Syria</option>
+                        <option value="4">Change in Kenya</option>
+                        <option value="5">Clean water</option>
+                        <option value="6">Mental health Awareness</option>
+                    </select>
+
+                </div>
+                <div class="don-form">
+                    <label>Amount</label>
+                    <input type="text" placeholder="££"  required/>
+                </div>
+
+
+                <div class="don-form">
+                    <label>Enter your Name</label>
+                    <input type="text" placeholder="Name on Card" />
+                </div>
+
+                <div class="don-form">
+                    <label>Card Number</label>
+                    <input type="text" placeholder="1122 5444 2222 3268" required maxlength="16" /> <!--required means compulsay without this form not going to submit maxlength indicate how many words-->
+                </div>
+
+                <div class="don-form">
+                    <label>Expiry Date</label>
+                    <input type="text" placeholder="MM/YY" />
+                </div>
+
+                <div class="don-form">
+                    <label>CVC</label>
+                    <input type="text" placeholder="520" required maxlength="520" />
+                </div>
+
+                <div class="don-btn">
+                    <button type="submit"> Proceed to Paymnet</button>
+
+                </div>
+
+
+            </div>
+        </form>
+    </div>
+   
+
+</body>
+</html>
